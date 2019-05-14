@@ -1,1 +1,1 @@
-2019 WorldCapital Integrated Solutions, LLC. All rights reserved. 
+(c) 2019 WorldCapital Integrated Solutions, LLC. All rights reserved. 
